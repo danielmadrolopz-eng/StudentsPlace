@@ -3,8 +3,8 @@ const $ = (s,root=document)=>root.querySelector(s);let db;
 let sessionUser = null;
 let remoteListings = [];
 
-const SUPABASE_URL = 'PEGA_AQUI_PROJECT_URL';
-const SUPABASE_KEY = 'PEGA_AQUI_PUBLISHABLE_KEY';
+const SUPABASE_URL = 'https://ojgodhzvoilpbojgqydn.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_oslhNxOKMoetBs7YZ3e8fg_H575LrqF';
 const read = (k, fallback=[]) => {try{return JSON.parse(localStorage.getItem(k)) ?? fallback}catch{return fallback}};
 const write = (k,v)=>localStorage.setItem(k,JSON.stringify(v));
 const currentUser = ()=>read('sp_user',null);
