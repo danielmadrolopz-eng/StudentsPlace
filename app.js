@@ -187,7 +187,7 @@ async function loadListings() {
     price: x.precio,
     available: x.disponibilidad,
     description: x.descripcion || '',
-    owner: x.user_id
+    owner: x.propietario_id
   }));
 }
 
@@ -357,8 +357,8 @@ async function publish() {
       tipo: d.type,
       precio: Number(d.price),
       disponibilidad: d.available,
-      descripcion: d.description,
-      user_id: user.id
+     descripcion: d.description,
+propietario_id: user.id
     });
 
     if (error) {
